@@ -1,0 +1,62 @@
+{
+    "name": "misaf/vendra-verification",
+    "description": "Provider-neutral user profile verification records for Vendra",
+    "license": "MIT",
+    "type": "vendra-module",
+    "keywords": [
+        "laravel",
+        "filamentphp",
+        "misaf",
+        "vendra",
+        "verification"
+    ],
+    "authors": [
+        {
+            "name": "Ehsan Mahmoodi",
+            "email": "misaf.1990@gmail.com",
+            "role": "Developer"
+        }
+    ],
+    "homepage": "https://github.com/misaf/vendra-verification",
+    "support": {
+        "issues": "https://github.com/misaf/vendra-verification/issues",
+        "source": "https://github.com/misaf/vendra-verification"
+    },
+    "require": {
+        "php": "^8.4",
+        "misaf/vendra-support": "self.version",
+        "misaf/vendra-user-profile": "self.version",
+        "spatie/laravel-package-tools": "^1.93.1"
+    },
+    "minimum-stability": "stable",
+    "prefer-stable": true,
+    "autoload": {
+        "psr-4": {
+            "Misaf\\VendraVerification\\": "src/",
+            "Misaf\\VendraVerification\\Database\\Seeders\\": "database/seeders/"
+        }
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "Misaf\\VendraVerification\\Database\\Factories\\": "database/factories/"
+        }
+    },
+    "config": {
+        "allow-plugins": {
+            "pestphp/pest-plugin": true,
+            "php-http/discovery": true,
+            "phpstan/extension-installer": true
+        },
+        "optimize-autoloader": true,
+        "preferred-install": "dist",
+        "sort-packages": true
+    },
+    "extra": {
+        "laravel": {
+            "providers": [
+                "Misaf\\VendraVerification\\Providers\\VerificationServiceProvider"
+            ]
+        }
+    },
+    "$schema": "https://getcomposer.org/schema.json"
+}
